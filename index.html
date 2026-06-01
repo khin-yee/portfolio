@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Khin Yee Mon Thant | Junior C# ASP.NET Developer</title>
+  <meta name="description" content="Portfolio of Khin Yee Mon Thant - Junior C# ASP.NET Developer from Myanmar, specializing in backend APIs, web development, and database management." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particles Background -->
+  <div id="particles"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>KYMT<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="badge-dot"></span> Open to opportunities</div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Khin Yee Mon Thant</span>
+      </h1>
+      <div class="hero-subtitle">
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        Enthusiastic Junior C# ASP.NET Developer from Yangon, Myanmar.
+        Passionate about backend APIs, clean architecture, and building impactful web applications.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+        <a href="https://drive.google.com/uc?export=download&id=17XgNvcswwzuUh2-k5o3bmkYFLSfERsCy"
+           target="_blank" rel="noopener noreferrer"
+           class="btn btn-download" id="downloadCvBtn">
+          <span class="download-icon">⬇</span> Download CV
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years Exp.</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5</span><span class="stat-label">Certificates</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-circle">
+          <div class="avatar-inner">
+            <div class="code-art">
+              <div class="code-line"><span class="kw">const</span> <span class="fn">dev</span> = {</div>
+              <div class="code-line indent"><span class="key">name</span>: <span class="str">"Khin Yee Mon"</span>,</div>
+              <div class="code-line indent"><span class="key">role</span>: <span class="str">"C# Developer"</span>,</div>
+              <div class="code-line indent"><span class="key">skills</span>: [<span class="str">"C#"</span>,</div>
+              <div class="code-line indent2"><span class="str">"ASP.NET"</span>,</div>
+              <div class="code-line indent2"><span class="str">"React"</span>],</div>
+              <div class="code-line indent"><span class="key">available</span>: <span class="bool">true</span></div>
+              <div class="code-line">};</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="floating-badge badge-1">C# .NET</div>
+      <div class="floating-badge badge-2">ASP.NET</div>
+      <div class="floating-badge badge-3">SQL</div>
+      <div class="floating-badge badge-4">React</div>
+    </div>
+    <a href="#about" class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="about-icon">🎯</div>
+          <h3>Goal-Oriented</h3>
+          <p>I focus on building solutions that truly solve problems, not just writing code for the sake of it.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">💡</div>
+          <h3>Creative Thinker</h3>
+          <p>I approach every challenge with curiosity and creativity, finding elegant solutions to complex problems.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-icon">🚀</div>
+          <h3>Fast Learner</h3>
+          <p>Technology evolves fast. I stay current with modern tools and frameworks to deliver the best solutions.</p>
+        </div>
+      </div>
+      <div class="about-bio">
+        <div class="bio-image">
+          <div class="bio-avatar">
+            <div class="initials">KY</div>
+            <div class="bio-ring"></div>
+          </div>
+        </div>
+        <div class="bio-text">
+          <h3>A bit more about me</h3>
+          <p>
+            I'm an enthusiastic and motivated Junior C# ASP.NET Developer with a passion for building web applications.
+            Currently a fourth-year Computer Science student at the University of Computer Studies, Yangon.
+          </p>
+          <p>
+            With a solid foundation in C# programming and ASP.NET framework, I specialize in building RESTful APIs,
+            database management, and scalable backend systems. I love learning new things and contributing to dynamic teams.
+          </p>
+          <div class="bio-info">
+            <div class="info-item"><span class="info-label">📍 Location:</span> No17(B), Yadanar Street, Kyauk Myaung, Yangon</div>
+            <div class="info-item"><span class="info-label">🎓 Education:</span> B.Sc. Computer Science — UCSY, Yangon</div>
+            <div class="info-item"><span class="info-label">🏢 Current Role:</span> Junior Software Developer @ ABank</div>
+            <div class="info-item"><span class="info-label">🎂 Born:</span> 7th June 2000</div>
+            <div class="info-item"><span class="info-label">💼 Status:</span> <span class="available">Open to opportunities</span></div>
+          </div>
+          <div class="bio-btns">
+            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+            <a href="https://drive.google.com/uc?export=download&id=17XgNvcswwzuUh2-k5o3bmkYFLSfERsCy"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-download">
+              <span class="download-icon">⬇</span> Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3 class="category-title">Backend</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><span>C# / ASP.NET</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>RESTful APIs</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Entity Framework</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="category-title">Frontend & Web</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML & CSS</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>JavaScript</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Bootstrap / PHP</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="category-title">Database & Tools</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><span>SQL Server / MySQL</span><span>82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>PostgreSQL</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Git / Scrum / Agile</span><span>78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-tags">
+        <span class="tech-tag">C#</span>
+        <span class="tech-tag">ASP.NET MVC</span>
+        <span class="tech-tag">ASP.NET Core</span>
+        <span class="tech-tag">REST API</span>
+        <span class="tech-tag">Entity Framework</span>
+        <span class="tech-tag">SQL Server</span>
+        <span class="tech-tag">MySQL</span>
+        <span class="tech-tag">PostgreSQL</span>
+        <span class="tech-tag">HTML5 & CSS3</span>
+        <span class="tech-tag">JavaScript</span>
+        <span class="tech-tag">Bootstrap</span>
+        <span class="tech-tag">PHP</span>
+        <span class="tech-tag">Git & GitHub</span>
+        <span class="tech-tag">Scrum / Agile</span>
+        <span class="tech-tag">MS Office</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-img">
+            <div class="project-mockup pm-1">
+              <div class="mockup-bar"></div>
+              <div class="mockup-content">
+                <div class="mockup-sidebar"></div>
+                <div class="mockup-main">
+                  <div class="mockup-row"></div>
+                  <div class="mockup-row short"></div>
+                  <div class="mockup-grid">
+                    <div class="mockup-card"></div>
+                    <div class="mockup-card"></div>
+                    <div class="mockup-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">C#</span><span class="tag">ASP.NET MVC</span><span class="tag">Entity Framework</span><span class="tag">SQL</span>
+            </div>
+            <h3>ABank Web Portal (Professional)</h3>
+            <p>Designed and implemented web portals using ASP.NET MVC, leveraging RESTful APIs for scalable backend communication. Used Entity Framework for ORM and incorporated responsive design principles for optimal UX.</p>
+            <div class="project-links">
+              <a href="https://github.com/khin-yee" target="_blank" class="project-btn">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-mockup pm-2">
+              <div class="mockup-bar"></div>
+              <div class="mockup-content center">
+                <div class="mockup-form">
+                  <div class="mockup-input"></div>
+                  <div class="mockup-input"></div>
+                  <div class="mockup-btn-mock"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">HTML/CSS</span><span class="tag">Bootstrap</span><span class="tag">PHP</span><span class="tag">SQL</span>
+            </div>
+            <h3>Cake Bakery System</h3>
+            <p>A responsive website for a cake bakery business featuring a full product catalog, ordering system, and database management. Built in 3rd year (2017-2018).</p>
+            <div class="project-links">
+              <a href="https://github.com/khin-yee" target="_blank" class="project-btn">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <div class="project-mockup pm-3">
+              <div class="mockup-bar"></div>
+              <div class="mockup-content">
+                <div class="mockup-list">
+                  <div class="mockup-list-item"></div>
+                  <div class="mockup-list-item"></div>
+                  <div class="mockup-list-item"></div>
+                  <div class="mockup-list-item active"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">HTML/CSS</span><span class="tag">JavaScript</span>
+            </div>
+            <h3>Food Order System Website</h3>
+            <p>A web-based food ordering system created as a team project. Focused on dynamic UI using JavaScript with a clean and intuitive user experience for browsing and ordering food items.</p>
+            <div class="project-links">
+              <a href="https://github.com/khin-yee" target="_blank" class="project-btn">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <p class="section-desc">Have a project in mind or just want to say hi? I'd love to hear from you!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <h4>Email</h4>
+            <p>yeekhin248@gmail.com</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h4>Phone</h4>
+            <p>09444519687</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💼</div>
+            <h4>LinkedIn</h4>
+            <p>khin-yee-mon-thant-b48b6422b</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">🐙</div>
+            <h4>GitHub</h4>
+            <p>github.com/khin-yee</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Project Inquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submitBtn">
+            <span>Send Message</span>
+            <span class="btn-icon">🚀</span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>KYMT<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-text">Khin Yee Mon Thant — Built with ❤️ and lots of ☕</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Khin Yee Mon Thant. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
